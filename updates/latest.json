@@ -1,0 +1,17 @@
+{
+  "product": "Photo Ez",
+  "version": "1.1.0",
+  "minimum_supported_version": "1.0.0",
+  "channel": "stable",
+  "download_url": "https://github.com/pengeangean/Photo-Ez-Releases/releases/download/v1.1.0/Photo-Ez-Setup-1.1.0.exe",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "size": 1,
+  "release_date": "2026-12-26",
+  "release_name": "Photo Ez 1.1.0",
+  "release_notes": "",
+  "features": [],
+  "bug_fixes": [],
+  "mandatory": false,
+  "published": false,
+  "signature": "96a73e6866502c7d3d67ff50b42299c8ae03aa75b58aeb409d3529c827f3064e8184004224d89cc1716b78db29783e90b108d8fb78ad8653330458e5f6a29e0f"
+}
