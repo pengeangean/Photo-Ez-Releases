@@ -4,14 +4,18 @@
   "minimum_supported_version": "1.0.0",
   "channel": "stable",
   "download_url": "https://github.com/pengeangean/Photo-Ez-Releases/releases/download/v1.1.0/Photo-Ez-Setup-1.1.0.exe",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "size": 1,
+  "sha256": "bafa24fecbb1891c48edb412d828d13c608381f911f7f08a90d63811863614b0",
+  "size": 165053015,
   "release_date": "2026-12-26",
   "release_name": "Photo Ez 1.1.0",
-  "release_notes": "",
-  "features": [],
+  "release_notes": "Copies of Photo Ez older than 1.1.0 cannot update themselves: install this version once by hand.\nកំណែមុន 1.1.0 មិនអាច Update ដោយខ្លួនឯងបានទេ៖ សូមដំឡើងកំណែនេះម្តងដោយដៃ។",
+  "features": [
+    "67 more Khmer fonts for the Text tool: Khmer OS, Battambang, Moul, Koulen, Nokora, Noto Sans Khmer, Khmer Busra and others / ពុម្ពអក្សរខ្មែរថ្មី ៦៧ សម្រាប់ឧបករណ៍អក្សរ",
+    "Settings › Check for Updates: see and install a new version when you choose to; never automatic / ការកំណត់ › ពិនិត្យរកកំណែថ្មី៖ មើល និងដំឡើងកំណែថ្មីនៅពេលអ្នកចង់ មិនដែលធ្វើដោយស្វ័យប្រវត្តិទេ",
+    "Cloud AI with your own API key: Google Gemini, OpenAI, ElevenLabs or OpenRouter / AI តាម Cloud ដោយប្រើ API key ផ្ទាល់ខ្លួន៖ Google Gemini, OpenAI, ElevenLabs ឬ OpenRouter"
+  ],
   "bug_fixes": [],
   "mandatory": false,
-  "published": false,
-  "signature": "96a73e6866502c7d3d67ff50b42299c8ae03aa75b58aeb409d3529c827f3064e8184004224d89cc1716b78db29783e90b108d8fb78ad8653330458e5f6a29e0f"
+  "published": true,
+  "signature": "f73b5c91e5edc609ed779bd4a6fcd64538e3fca5a7b69b524d0f63b3a4f6c2d7b9c04df5581d5bdd43ca0d48a266b9e0e9283f0a9d29a38a738e8db866f33407"
 }
